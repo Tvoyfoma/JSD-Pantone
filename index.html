@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantone Colors — Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🎨 PANTONE</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="about.html">О Pantone</a></li>
+        </ul>
+        <div class="burger" id="burger">&#9776;</div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1 id="hero-title">Цвет меняет всё</h1>
+            <p id="hero-sub">Откройте мир палитры Pantone — стандарта цвета для всего мира</p>
+            <button id="hero-btn" onclick="window.location.href='catalog.html'">Смотреть палитру</button>
+        </div>
+        <div class="hero-swatches" id="hero-swatches"></div>
+    </section>
+
+    <section class="color-of-year">
+        <h2>Цвет года 2026</h2>
+        <div class="coy-block" id="coy-block">
+            <div class="coy-swatch" id="coy-swatch" style="background:#5C6BC0"></div>
+            <div class="coy-info">
+                <h3>Future Dusk</h3>
+                <p>PANTONE 19-3748</p>
+                <p class="coy-desc">Глубокий индиго, балансирующий между синим и фиолетовым. В 2026 году Pantone выбрал этот цвет как символ цифровой эпохи и устремлённости в будущее.</p>
+                <button id="copy-hex-btn">Скопировать HEX</button>
+                <span id="copy-msg" style="display:none; color:green; margin-left:10px;">✓ Скопировано!</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured">
+        <h2>Популярные цвета</h2>
+        <div class="featured-grid" id="featured-grid"></div>
+    </section>
+
+    <section class="keyboard-section">
+        <h2>Нажми любую клавишу</h2>
+        <p>Каждая клавиша создаёт свой цвет!</p>
+        <div id="key-display" class="key-display">
+            <div id="key-box" class="key-box">нажми клавишу</div>
+            <div id="key-color-box" class="key-color-box"></div>
+        </div>
+        <p id="key-name" class="key-name"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Pantone Fan Site</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

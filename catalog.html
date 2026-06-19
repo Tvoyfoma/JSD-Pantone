@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantone — Каталог цветов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🎨 PANTONE</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html" class="active">Каталог</a></li>
+            <li><a href="about.html">О Pantone</a></li>
+        </ul>
+        <div class="burger" id="burger">&#9776;</div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Каталог цветов</h1>
+        <p>Наведи на карточку — узнай больше о цвете</p>
+    </div>
+
+    <div class="catalog-controls">
+        <input type="text" id="search-input" placeholder="Поиск по названию..." />
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="warm">Тёплые</button>
+            <button class="filter-btn" data-filter="cool">Холодные</button>
+            <button class="filter-btn" data-filter="neutral">Нейтральные</button>
+        </div>
+    </div>
+
+    <div class="catalog-grid" id="catalog-grid"></div>
+
+    <div id="color-modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">✕</button>
+            <div id="modal-swatch" class="modal-swatch"></div>
+            <h2 id="modal-name"></h2>
+            <p id="modal-code"></p>
+            <p id="modal-hex"></p>
+            <p id="modal-desc"></p>
+            <button id="modal-copy">Скопировать HEX</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Pantone Fan Site</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>

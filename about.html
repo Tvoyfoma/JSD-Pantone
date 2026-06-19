@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantone — О компании</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🎨 PANTONE</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="about.html" class="active">О Pantone</a></li>
+        </ul>
+        <div class="burger" id="burger">&#9776;</div>
+    </nav>
+
+    <div class="page-header">
+        <h1>О Pantone</h1>
+        <p>История компании, которая изменила мир цвета</p>
+    </div>
+
+    <section class="about-section">
+        <div class="about-card" data-aos="fade-up">
+            <div class="about-icon">📅</div>
+            <h3>Основана в 1963 году</h3>
+            <p>Лоренс Херберт создал стандартизированную систему цветов, чтобы полиграфисты по всему миру могли говорить на одном языке.</p>
+        </div>
+        <div class="about-card" data-aos="fade-up">
+            <div class="about-icon">🌍</div>
+            <h3>Мировой стандарт</h3>
+            <p>Сегодня Pantone используют дизайнеры, художники, архитекторы и производители в более чем 100 странах мира.</p>
+        </div>
+        <div class="about-card" data-aos="fade-up">
+            <div class="about-icon">🎨</div>
+            <h3>Более 10 000 цветов</h3>
+            <p>В системе Pantone насчитывается свыше 10 000 оттенков для полиграфии, текстиля, пластика и цифрового дизайна.</p>
+        </div>
+    </section>
+
+    <section class="timeline-section">
+        <h2>История цветов года</h2>
+        <p class="timeline-hint">Нажимай на год, чтобы увидеть цвет!</p>
+        <div class="timeline" id="timeline"></div>
+        <div id="timeline-preview" class="timeline-preview" style="display:none;">
+            <div id="tl-swatch" class="tl-swatch"></div>
+            <div class="tl-info">
+                <h3 id="tl-name"></h3>
+                <p id="tl-code"></p>
+                <p id="tl-year-label"></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="quiz-section">
+        <h2>Угадай цвет Pantone!</h2>
+        <p>Посмотри на образец и выбери правильное название</p>
+        <div class="quiz-box" id="quiz-box">
+            <div id="quiz-swatch" class="quiz-swatch"></div>
+            <div id="quiz-options" class="quiz-options"></div>
+            <div id="quiz-result" class="quiz-result"></div>
+            <button id="quiz-next" style="display:none;">Следующий вопрос →</button>
+        </div>
+        <p>Счёт: <span id="quiz-score">0</span> / <span id="quiz-total">0</span></p>
+    </section>
+
+    <section class="mouse-trail-section">
+        <h2>Цветовой след</h2>
+        <p>Двигай мышью по этой области!</p>
+        <div id="trail-area" class="trail-area">
+            <span class="trail-hint">← Веди сюда мышь →</span>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Pantone Fan Site</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="about.js"></script>
+</body>
+</html>
